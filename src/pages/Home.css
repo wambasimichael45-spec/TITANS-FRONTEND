@@ -1,0 +1,37 @@
+.home { min-height: 100vh; }
+.home__cta {
+  background: linear-gradient(135deg, #1E88E5, #1565C0);
+  padding: 80px 24px;
+  text-align: center;
+}
+.home__cta-inner { max-width: 600px; margin: 0 auto; }
+.home__cta h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(24px, 4vw, 38px);
+  font-weight: 800; color: #fff; margin-bottom: 14px;
+}
+.home__cta p {
+  font-size: 16px; color: rgba(255,255,255,0.8);
+  line-height: 1.6; margin-bottom: 32px;
+}
+.home__cta-btns {
+  display: flex; flex-direction: column; gap: 12px;
+  align-items: center;
+}
+@media (min-width: 480px) { .home__cta-btns { flex-direction: row; justify-content: center; } }
+.home__cta-btn {
+  padding: 15px 32px; border-radius: 12px;
+  font-size: 15px; font-weight: 600;
+  text-decoration: none; transition: all 0.2s;
+  min-width: 180px; text-align: center;
+}
+.home__cta-btn--primary {
+  background: #fff; color: #1E88E5;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+.home__cta-btn--primary:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(0,0,0,0.25); }
+.home__cta-btn--secondary {
+  background: rgba(255,255,255,0.15);
+  color: #fff; border: 1.5px solid rgba(255,255,255,0.35);
+}
+.home__cta-btn--secondary:hover { background: rgba(255,255,255,0.22); transform: translateY(-2px); }

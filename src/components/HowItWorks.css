@@ -1,0 +1,85 @@
+.hiw { background: #fff; padding: 80px 24px; }
+.hiw__inner { max-width: 1100px; margin: 0 auto; }
+.hiw__header { text-align: center; margin-bottom: 56px; }
+.hiw__label {
+  display: inline-block;
+  font-size: 12px; font-weight: 600;
+  color: #1E88E5; text-transform: uppercase;
+  letter-spacing: 1.5px; margin-bottom: 12px;
+}
+.hiw__title {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(24px, 4vw, 38px);
+  font-weight: 800; color: #0F172A;
+  letter-spacing: -0.02em; margin-bottom: 14px;
+}
+.hiw__sub {
+  font-size: 16px; color: #64748B;
+  max-width: 480px; margin: 0 auto;
+  line-height: 1.6;
+}
+.hiw__steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  position: relative;
+}
+@media (min-width: 768px) {
+  .hiw__steps { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+}
+.hiw__step {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 20px;
+  padding: 28px 24px;
+  position: relative;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.hiw__step:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+}
+.hiw__step-num {
+  display: inline-flex;
+  align-items: center; justify-content: center;
+  width: 32px; height: 32px;
+  border-radius: 9px;
+  font-family: 'Syne', sans-serif;
+  font-weight: 800; font-size: 13px;
+  color: #fff; margin-bottom: 14px;
+}
+.hiw__step-icon { font-size: 32px; margin-bottom: 12px; display: block; }
+.hiw__step-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 18px; font-weight: 700;
+  color: #0F172A; margin-bottom: 10px;
+}
+.hiw__step-desc {
+  font-size: 14px; color: #64748B; line-height: 1.7;
+}
+.hiw__connector {
+  display: none;
+  position: absolute;
+  right: -20px; top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px; color: #CBD5E1;
+  z-index: 1;
+}
+@media (min-width: 768px) { .hiw__connector { display: block; } }
+.hiw__cta { text-align: center; margin-top: 48px; }
+.hiw__btn {
+  display: inline-flex;
+  padding: 14px 32px;
+  background: #1E88E5;
+  color: #fff;
+  border-radius: 12px;
+  font-size: 15px; font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgba(30,136,229,0.3);
+  transition: all 0.2s;
+}
+.hiw__btn:hover {
+  background: #1565C0;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(30,136,229,0.4);
+}

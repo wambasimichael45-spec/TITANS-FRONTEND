@@ -1,0 +1,39 @@
+.testi { background: #0B1120; padding: 80px 24px; }
+.testi__inner { max-width: 1100px; margin: 0 auto; }
+.testi__header { text-align: center; margin-bottom: 48px; }
+.testi__label {
+  display: inline-block; font-size: 12px; font-weight: 600;
+  color: #4FC3F7; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px;
+}
+.testi__title {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(22px, 3.5vw, 34px); font-weight: 800; color: #fff;
+}
+.testi__grid {
+  display: grid; grid-template-columns: 1fr; gap: 20px;
+}
+@media (min-width: 768px) { .testi__grid { grid-template-columns: repeat(3,1fr); } }
+.testi__card {
+  background: rgba(15,30,56,0.8);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 18px; padding: 24px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.testi__card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0,0,0,0.3);
+  border-color: rgba(30,136,229,0.3);
+}
+.testi__stars { color: #F59E0B; font-size: 16px; letter-spacing: 3px; margin-bottom: 14px; }
+.testi__quote {
+  font-size: 14px; color: #94A3B8; line-height: 1.7;
+  margin-bottom: 20px; font-style: italic;
+}
+.testi__author { display: flex; align-items: center; gap: 12px; }
+.testi__avatar {
+  width: 42px; height: 42px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 700; color: #fff; flex-shrink: 0;
+}
+.testi__name { font-size: 14px; font-weight: 700; color: #fff; }
+.testi__role { font-size: 11px; color: #64748B; margin-top: 2px; }
